@@ -1,1 +1,1 @@
-Welcome to the nex wiki!
+Welcome to future
